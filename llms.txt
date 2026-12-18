@@ -1,0 +1,20 @@
+# Compact spin Pauli locality
+
+Research repository on exact and approximate Pauli representations of fully compact higher-spin encodings (dimension 2^m). Error is normalized operator norm. Exact signed-permutation, ordinary binary/Gray and phase-optimized fixed-Gray statements have distinct scopes.
+
+## Core
+- [Overview](README.md)
+- [Scientific account](science/README.md)
+- [Model](science/model.md)
+- [Exact Pauli counts](science/exact-count.md)
+- [Approximate locality](science/approximate-locality.md)
+- [Joint phase optimization](science/joint-gauge.md)
+- [Sparse approximation](science/sparse-approximation.md)
+- [Joint locality and sparsity](science/joint-resources.md)
+
+## Learning and verification
+- [Learning path](learning/README.md)
+- [Source bridge](learning/bridge.md)
+- [Milestones](learning/milestones.md)
+- [Related work](references/RELATED_WORK.md)
+- [Verification](verification/README.md)
