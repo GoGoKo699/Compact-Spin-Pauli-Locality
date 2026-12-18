@@ -10,7 +10,7 @@ Let the spin irrep have dimension $`d=2^m`$, with spin $`S=(d-1)/2`$ and ordered
 \langle t|A_x|t-1\rangle
 =\langle t-1|A_x|t\rangle
 =f(t/d),\qquad
-f(u)=\sqrt{u(1-u)},\qquad 1\le t<d.
+f(u)=\sqrt{u(1-u)},\qquad 1\le t\lt d.
 ```
 
 The norm of $`A_x`$ is $`(d-1)/d`$. Fix an operator-norm error $`0\lt \epsilon\le 1/64`$. Interaction locality means the maximum weight of a Pauli string in a Hermitian sum which approximates this generator to error $`\epsilon`$. There is no restriction on the number of terms in this definition. The encoding uses exactly $`m`$ qubits and no unused or ancillary states.
@@ -70,7 +70,7 @@ Approximating each $`P_h`$ separately to constant error would be insufficient: s
 
 ```math
 p(0)=1,\qquad p(1)\le\eta,\qquad
-1\ge p(s)\ge p(s+1)\ge0\quad (0\le s<m).
+1\ge p(s)\ge p(s+1)\ge0\quad (0\le s\lt m).
 ```
 
 To construct it, let $`T_r`$ denote the degree-$`r`$ Chebyshev polynomial satisfying $`T_r(\cos\theta)=\cos(r\theta)`$. For a threshold $`a=2^j\le m/2`$, define
