@@ -20,7 +20,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     env:
-      CAPTURE_REVISION: d4949642130f44ee0fe448b3e203454221d938c0
+      CAPTURE_REVISION: d4680c82a598b3161bf57c9489f1327c236f70bb
     steps:
       - name: Check out the validation helper source
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
